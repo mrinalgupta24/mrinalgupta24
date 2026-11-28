@@ -1,11 +1,12 @@
-![GitHub Banner](https://raw.githubusercontent.com/mrinalgupta24/mrinalgupta24/c9bc61dc1098e51202b9e93c29850159890a4cfa/bbcbe1c6-edc0-40e3-9d6f-2feafd7e8922.png)
+![Mrinal Gupta: Implementation Engineer, AI & Automation, Cloud & DevOps](./github-banner.webp)
 
 <h1 align="center">Hi, I'm Mrinal Gupta 👋</h1>
-<h3 align="center">Customer Success Engineer | AI & Automation | Cloud & DevOps</h3>
+<h3 align="center">Implementation Engineer | AI & Automation | Cloud & DevOps</h3>
 
 <p align="center">
   <a href="https://mrinalguptawebsite.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/mrinal-gupta24/">LinkedIn</a> •
+  <a href="https://mrinalguptawebsite.vercel.app/Mrinal_Gupta_Resume.pdf">Resume</a> •
   <a href="mailto:mrinal.gupta.work@gmail.com">Email</a>
 </p>
 
@@ -13,28 +14,30 @@
 
 ### 👨‍💻 About Me
 
-I'm a Customer Success Engineer passionate about solving complex technical problems, building AI-powered solutions, and helping customers get the most out of technology.
+I turn SaaS platforms into real results for enterprise customers. I take each client from contract to go-live: shaping the product around their workflows, migrating and validating their data, and connecting the tools they already use. When work repeats, I build AI agents to handle it.
 
-- 🚀 Currently working at **Keychain.com**, helping global customers onboard and operationalize their data workflows.
-- 🤖 Built **Keychain Galaxy AI**, an AI-powered ETL agent that automates data extraction and preparation.
-- 🛠️ Experienced in technical troubleshooting, production support, root cause analysis, API integrations, and SaaS implementations.
-- ☁️ Interested in cloud infrastructure, DevOps, observability, and reliable distributed systems.
-- 🔗 Explore my work: [mrinalguptawebsite.vercel.app](https://mrinalguptawebsite.vercel.app/)
+- 🚀 Implementation Engineer at **Keychain.com**, onboarding 100+ global clients onto an AI-powered CPG platform.
+- 🤖 Built **Keychain Galaxy AI**, an LLM agent that extracts and validates client data and answers platform questions as a chatbot.
+- 🧠 50+ AI agents built and shipped to production across Keychain and DronaHQ.
+- ☁️ 7+ cloud and AI certifications; I work across AWS, Google Cloud and Azure.
+- 🔗 Portfolio, projects and resume: [mrinalguptawebsite.vercel.app](https://mrinalguptawebsite.vercel.app/)
 - 📫 Reach me at **mrinal.gupta.work@gmail.com**
 
 ### 💼 Professional Experience
 
-**Customer Success Engineer — Keychain.com**
-- Manage end-to-end onboarding and implementation for 100+ clients.
-- Build AI-assisted data extraction and transformation workflows.
-- Prepare, validate, and standardize customer and vendor data for ERP ingestion.
-- Troubleshoot data quality issues, configuration problems, and onboarding blockers.
+**Implementation Engineer — Keychain.com** · July 2026 – Present
+- Lead implementation for 100+ global clients, from account setup and configuration to go-live.
+- Built Keychain Galaxy AI, an LLM agent that cut manual onboarding effort by 40%.
+- Built the AI Alert Agent on AWS: AI-written incident summaries and root causes sent to Slack and email.
+- Run each client's data pipeline: ingest, standardize and validate data into ERP-ready datasets.
+- Investigate ingestion failures with logs, JSON payloads and SQL, and work with Engineering and Product on fixes.
 
-**Customer Success Engineer — DronaHQ**
-- Supported 50+ enterprise clients across onboarding, deployments, and production troubleshooting.
-- Worked on AI agents, Voice AI agents, and business process automation.
-- Investigated production issues using SQL, logs, and monitoring tools.
-- Collaborated with Product and Engineering teams to resolve bugs and improve customer experience.
+**Customer Success Engineer — DronaHQ** · Jan 2025 – June 2026
+- Primary technical contact for 50+ enterprise clients across onboarding, deployments and production support.
+- Diagnosed Tier 1–3 issues across REST APIs, databases, authentication, webhooks and cloud environments.
+- Built an AI ticket triage agent that automates investigation and replies, with Slack and email escalation.
+- Built DronaHQ AI agents for business and support use cases, on cloud and self-hosted setups.
+- Used AWS CloudWatch, Datadog and Grafana to investigate issues and meet SLAs.
 
 ### 🧰 Tech Stack
 
@@ -85,18 +88,19 @@ I'm a Customer Success Engineer passionate about solving complex technical probl
 
 ### 🚀 Featured Projects
 
-**1. Keychain Galaxy AI — AI-Powered ETL**
-- Developed an AI-powered agent for automated data extraction and preparation.
-- Reduced manual effort in data processing by 40%.
-- Built around structured data transformation, validation, and onboarding workflows.
+**1. Keychain Galaxy AI — LLM data agent and chatbot**
+- Extracts, transforms and validates client data from spreadsheets, PDFs and CSVs into ERP-ready datasets.
+- Cut manual onboarding effort by 40%, and answers questions about Keychain OS as a customer-facing chatbot.
 
-**2. AI Alert Agent**
-- Built an AI-powered incident alerting workflow integrating AWS CloudWatch, SNS, Lambda, and AI agents.
-- Automated log analysis, incident summarization, and root cause investigation.
+**2. AI Alert Agent — Keychain internal tool**
+- Incident monitoring on AWS CloudWatch, SNS and Lambda with AI-written summaries and root-cause insights.
+- Sends alerts to Slack and email, with 92% summarization accuracy.
 
-**3. Uptime Fury — Website Monitoring**
-- Developed a web application for monitoring website uptime, DNS health, and server performance.
-- Built a responsive interface for monitoring and presenting service health.
+**3. AI Ticket Triage Agent**
+- Automates ticket triage, investigation and customer replies, escalating to a human over Slack and email.
+
+**4. Uptime Fury — Website Monitoring**
+- Web app that monitors website uptime, DNS health and server performance.
 
 🔗 **Explore my projects:** [GitHub Repositories](https://github.com/mrinalgupta24?tab=repositories) · [Portfolio](https://mrinalguptawebsite.vercel.app/)
 
@@ -123,5 +127,5 @@ I'm a Customer Success Engineer passionate about solving complex technical probl
 </p>
 
 <p align="center">
-  <i>Building practical solutions at the intersection of AI, cloud infrastructure, and customer experience.</i>
+  <i>Taking clients from contract to go-live, and building AI agents for the work that repeats.</i>
 </p>
